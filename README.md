@@ -1,58 +1,77 @@
+<div align="center">
+
 # Certifications & Learning
 
-This repository contains a summary of my professional certifications, workshops, and learning achievements.
+### Professional Development · Project Management · Productivity · Communication · Sustainability
+
+This repository presents my certifications, learning achievements, and professional development record.
+
+It is designed to show my commitment to continuous learning, professional growth, communication skills, project management knowledge, productivity, and sustainability awareness.
+
+</div>
 
 ---
 
-## Project Management
+## About This Repository
 
-### Project Management Kickoff - Waterfall
-**Issuing Organisation:** PMI  
-**Year:** 2023  
-**Focus Areas:** Project planning, project lifecycle, waterfall methodology, task management
-
-### Project Management Kickoff - Agile
-**Issuing Organisation:** PMI  
-**Year:** 2023  
-**Focus Areas:** Agile project management, iterative workflows, team collaboration, project delivery
+This repository contains my certifications, short courses, webinars, and learning achievements. It supports my professional profile by showing relevant learning in project management, productivity, communication, sustainability, and professional development.
 
 ---
 
-## Productivity & Professional Development
+## Certification Areas
 
-### Psychology of Productivity & Mastering Habits
-**Issuing Organisation:** Buraaq Academy  
-**Year:** 2025  
-**Focus Areas:** Productivity, habit formation, personal effectiveness, time management
-
----
-
-## Sustainability
-
-### Nestlé E-Learning 2024 Sustainability
-**Issuing Organisation:** Nestlé Connect  
-**Year:** 2024  
-**Focus Areas:** Sustainability, corporate responsibility, environmental awareness
+| Area | Details |
+|---|---|
+| Project Management | Waterfall and Agile project management foundations |
+| Productivity | Habit building, productivity, and time management |
+| Communication | English speaking and professional communication |
+| Sustainability | Sustainability awareness and responsible business learning |
+| Professional Development | General skills development and career-focused learning |
 
 ---
 
-## Communication & Language
+## Certifications
 
-### English Language Speaking Course
-**Issuing Organisation:** Buraaq Academy  
-**Year:** 2024  
-**Focus Areas:** Spoken English, communication skills, confidence building
-
-### IELTS Masterclass Webinar
-**Issuing Organisation:** Education and Research Desk  
-**Year:** 2024  
-**Focus Areas:** IELTS preparation, academic English, language development
+| Certification | Issuing Organisation | Year |
+|---|---|---|
+| Project Management Kickoff - Waterfall | PMI | 2023 |
+| Project Management Kickoff - Agile | PMI | 2023 |
+| Psychology of Productivity & Mastering Habits | Buraaq Academy | 2025 |
+| Nestlé E-Learning 2024 Sustainability | Nestlé Connect | 2024 |
+| English Language Speaking Course | Buraaq Academy | 2024 |
+| Roshan Kal Academy 10-Modules Completion | Roshan Kal Academy | 2024 |
+| IELTS Masterclass Webinar | Education and Research Desk | 2024 |
 
 ---
 
-## Additional Learning
+## Skills Supported by These Certifications
 
-### Roshan Kal Academy 10-Modules Completion
-**Issuing Organisation:** Roshan Kal Academy  
-**Year:** 2024  
-**Focus Areas:** Professional learning, personal development, skills enhancement
+| Skill Area | Relevance |
+|---|---|
+| Project Management | Supports planning, coordination, task tracking, and workflow management |
+| Agile & Waterfall | Helps understand different project delivery approaches |
+| Productivity | Supports time management, focus, and personal effectiveness |
+| Communication | Supports client communication and professional interaction |
+| Sustainability | Builds awareness of responsible business and environmental practices |
+| Professional Learning | Shows commitment to continuous improvement |
+
+---
+
+## Repository Structure
+
+```text
+certifications-and-learning/
+│
+├── README.md
+│
+├── project-management/
+│   └── README.md
+│
+├── productivity/
+│   └── README.md
+│
+├── communication/
+│   └── README.md
+│
+└── sustainability/
+    └── README.md
